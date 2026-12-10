@@ -15,6 +15,7 @@ jobs:
       - uses: mr-smithers-excellent/docker-build-push@v6
         name: Build & push Docker image
         with:
+          pushImage: false
           image: cblair/imageresize
           tags: pr-${{ github.event.number }}
           registry: docker.io
